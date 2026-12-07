@@ -1,0 +1,8 @@
+
+pair_id,strategy,correct_conflict_type,correct_conflicting_claim,explanation_score,observations
+BN_001,strategy_1,No,Partly,3,"Identified the disagreement but incorrectly classified it as contradictory_results and returned a Boolean for conflicting_claim."
+BN_001,strategy_2,Yes,Yes,5,"Correctly identified the methodological disagreement and explained the difference between the papers."
+ADAM_002,strategy_1,Yes,Partly,3,"Correct conflict category, but returned a Boolean instead of a descriptive conflicting claim and overstated the empirical comparison."
+ADAM_002,strategy_2,Yes,Partly,4,"Identified the convergence disagreement, but did not sufficiently qualify the assumptions behind the theoretical guarantees and counterexample."
+ADV_003,strategy_1,Yes,No,3,"Identified the disagreement but returned a Boolean instead of a descriptive conflicting claim and overstated Paper B's conclusion."
+ADV_003,strategy_2,Yes,Yes,4,"Identified the central disagreement and returned the required fields, but did not sufficiently distinguish the theoretical and experimental settings."

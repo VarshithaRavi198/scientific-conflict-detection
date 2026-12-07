@@ -1,0 +1,37 @@
+
+{
+  "pair_id": "ADAM_002",
+  "domain": "Deep Learning - Stochastic Optimization",
+  "paper_a": {
+    "title": "Adam: A Method for Stochastic Optimization",
+    "authors": [
+      "Diederik P. Kingma",
+      "Jimmy Ba"
+    ],
+    "year": 2015,
+    "venue": "International Conference on Learning Representations (ICLR)"
+  },
+  "paper_b": {
+    "title": "On the Convergence of Adam and Beyond",
+    "authors": [
+      "Sashank J. Reddi",
+      "Satyen Kale",
+      "Sanjiv Kumar"
+    ],
+    "year": 2018,
+    "venue": "International Conference on Learning Representations (ICLR)"
+  },
+  "conflicting_claim": "The papers differ in their conclusions about the convergence behaviour of Adam. Kingma and Ba provide a theoretical convergence analysis and regret bound for Adam under specified assumptions, whereas Reddi et al. demonstrate that Adam can fail to converge to an optimal solution in certain convex optimization settings and identify limitations in the earlier convergence analysis.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": {
+    "location": "Section 4, Theorem 4.1 and Corollary 4.2, pages 4-5",
+    "claim": "Adam achieves a regret bound under the assumptions and parameter conditions stated in the paper. The authors also show that its average regret converges at a rate of O(1/sqrt(T)).",
+    "support": "Theorem 4.1 establishes a regret guarantee, and Corollary 4.2 states that average regret converges to zero as the number of iterations increases."
+  },
+  "evidence_b": {
+    "location": "Abstract, Section 3, Theorem 3, pages 1-4; Section 5, pages 6-7",
+    "claim": "Adam can fail to converge to the optimal solution in certain convex optimization settings. The authors demonstrate this with explicit counterexamples and propose AMSGrad to address the convergence problem.",
+    "support": "Theorem 3 establishes a non-convergence example for Adam under specified conditions. Experiments also show cases where Adam has non-vanishing average regret while AMSGrad converges."
+  },
+  "explanation": "Both papers investigate the convergence behaviour of Adam, but they reach different conclusions about its convergence guarantees. Kingma and Ba establish a theoretical regret bound under specific assumptions and parameter schedules. Reddi et al. identify limitations in the earlier analysis and construct examples where Adam fails to converge to the optimal solution, motivating the AMSGrad algorithm. This disagreement is conditional: it does not mean Adam always fails to converge in practical applications."
+}

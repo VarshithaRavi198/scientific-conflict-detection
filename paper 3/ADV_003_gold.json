@@ -1,0 +1,34 @@
+
+{
+  "pair_id": "ADV_003",
+  "domain": "Adversarial Machine Learning",
+  "paper_a": {
+    "title": "Robustness May Be at Odds with Accuracy",
+    "authors": [
+      "Dimitris Tsipras",
+      "Shibani Santurkar",
+      "Logan Engstrom",
+      "Alexander Turner",
+      "Aleksander Madry"
+    ],
+    "year": 2019,
+    "venue": "International Conference on Learning Representations (ICLR)"
+  },
+  "paper_b": {
+    "title": "Understanding and Mitigating the Tradeoff between Robustness and Accuracy",
+    "authors": [
+      "Aditi Raghunathan",
+      "Sang Michael Xie",
+      "Fanny Yang",
+      "John Duchi",
+      "Percy Liang"
+    ],
+    "year": 2020,
+    "venue": "International Conference on Machine Learning (ICML)"
+  },
+  "conflicting_claim": "Whether improving adversarial robustness necessarily requires sacrificing standard accuracy. Tsipras et al. demonstrate a robustness-accuracy tradeoff in a theoretical setting and report supporting empirical observations. Raghunathan et al. show that robust self-training can mitigate this tradeoff in specified settings, improving robust error without sacrificing standard error.",
+  "conflict_type": "contradictory_results",
+  "evidence_a": "Abstract and theoretical and empirical results: the paper demonstrates that a tradeoff between standard accuracy and adversarial robustness exists in a simple setting and reports similar observations in more complex settings.",
+  "evidence_b": "Abstract and Sections 3-4, together with the CIFAR-10 experiments: the paper analyses the tradeoff and proposes robust self-training, reporting improvements in both standard and robust error in its evaluated settings.",
+  "explanation": "The papers report different outcomes concerning the robustness-accuracy tradeoff. Tsipras et al. demonstrate that the tradeoff can exist, whereas Raghunathan et al. show that robust self-training can mitigate it under particular assumptions and experimental settings. This is a qualified disagreement about the methods and conditions under which the tradeoff occurs, not proof that the tradeoff never exists."
+}
