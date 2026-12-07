@@ -9,7 +9,8 @@
       "Jimmy Ba"
     ],
     "year": 2015,
-    "venue": "International Conference on Learning Representations (ICLR)"
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "doi_or_url": "https://arxiv.org/abs/1412.6980"
   },
   "paper_b": {
     "title": "On the Convergence of Adam and Beyond",
@@ -19,7 +20,8 @@
       "Sanjiv Kumar"
     ],
     "year": 2018,
-    "venue": "International Conference on Learning Representations (ICLR)"
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "doi_or_url": "https://openreview.net/forum?id=ryQu7f-RZ"
   },
   "conflicting_claim": "The papers differ in their conclusions about the convergence behaviour of Adam. Kingma and Ba provide a theoretical convergence analysis and regret bound for Adam under specified assumptions, whereas Reddi et al. demonstrate that Adam can fail to converge to an optimal solution in certain convex optimization settings and identify limitations in the earlier convergence analysis.",
   "conflict_type": "contradictory_results",

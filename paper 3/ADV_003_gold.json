@@ -12,7 +12,8 @@
       "Aleksander Madry"
     ],
     "year": 2019,
-    "venue": "International Conference on Learning Representations (ICLR)"
+    "venue": "International Conference on Learning Representations (ICLR)",
+    "doi_or_url": "https://openreview.net/forum?id=SyxAb30cY7"
   },
   "paper_b": {
     "title": "Understanding and Mitigating the Tradeoff between Robustness and Accuracy",
@@ -24,7 +25,8 @@
       "Percy Liang"
     ],
     "year": 2020,
-    "venue": "International Conference on Machine Learning (ICML)"
+    "venue": "International Conference on Machine Learning (ICML)",
+    "doi_or_url": "https://proceedings.mlr.press/v119/raghunathan20a.html"
   },
   "conflicting_claim": "Whether improving adversarial robustness necessarily requires sacrificing standard accuracy. Tsipras et al. demonstrate a robustness-accuracy tradeoff in a theoretical setting and report supporting empirical observations. Raghunathan et al. show that robust self-training can mitigate this tradeoff in specified settings, improving robust error without sacrificing standard error.",
   "conflict_type": "contradictory_results",

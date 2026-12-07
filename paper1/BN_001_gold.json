@@ -9,7 +9,8 @@
       "Christian Szegedy"
     ],
     "year": 2015,
-    "venue": "International Conference on Machine Learning (ICML)"
+    "venue": "International Conference on Machine Learning (ICML)",
+    "doi_or_url": "https://proceedings.mlr.press/v37/ioffe15.html"
   },
   "paper_b": {
     "title": "How Does Batch Normalization Help Optimization?",
@@ -20,7 +21,8 @@
       "Aleksander Madry"
     ],
     "year": 2018,
-    "venue": "Advances in Neural Information Processing Systems (NeurIPS)"
+    "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
+    "doi_or_url": "https://arxiv.org/abs/1805.11604"
   },
   "conflicting_claim": "The papers disagree about whether reducing internal covariate shift is the main mechanism responsible for the training improvements provided by Batch Normalization. Ioffe and Szegedy present reducing internal covariate shift as a central motivation and explanation, whereas Santurkar et al. argue that this reduction has little connection to BatchNorm's effectiveness and that smoother optimization landscapes provide a better explanation.",
   "conflict_type": "methodological_disagreement",
